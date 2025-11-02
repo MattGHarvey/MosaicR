@@ -1,0 +1,17 @@
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/MosaicR
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/MosaicR.deps.json
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/MosaicR.runtimeconfig.json
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/MosaicR.dll
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/MosaicR.pdb
+/Users/matt/dotnetprojects/MosaicR/bin/Debug/net9.0/SixLabors.ImageSharp.dll
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.csproj.AssemblyReference.cache
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.GeneratedMSBuildEditorConfig.editorconfig
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.AssemblyInfoInputs.cache
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.AssemblyInfo.cs
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.csproj.CoreCompileInputs.cache
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.csproj.Up2Date
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.dll
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/refint/MosaicR.dll
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.pdb
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/MosaicR.genruntimeconfig.cache
+/Users/matt/dotnetprojects/MosaicR/obj/Debug/net9.0/ref/MosaicR.dll

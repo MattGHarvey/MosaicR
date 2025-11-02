@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "Awav/VRS1yI=",
+  "success": true,
+  "projectFilePath": "/Users/matt/dotnetprojects/MosaicR/MosaicR.csproj",
+  "expectedPackageFiles": [
+    "/Users/matt/.nuget/packages/sixlabors.imagesharp/3.1.7/sixlabors.imagesharp.3.1.7.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'SixLabors.ImageSharp' 3.1.7 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-rxmq-m78w-7wmc",
+      "projectPath": "/Users/matt/dotnetprojects/MosaicR/MosaicR.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/matt/dotnetprojects/MosaicR/MosaicR.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}
